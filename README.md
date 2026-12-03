@@ -22,11 +22,13 @@ What is in the game:
 
 ## Run it
 
+Needs Node 22 (standard library only, no installs).
+
 ```sh
 node serve.ts
 ```
 
-Then open http://localhost:8080 in desktop Chrome. No build step and no network needed: every file the game loads lives under `game/`.
+Then open http://localhost:8080 in desktop Chrome. No build step and no network needed: every file the game loads lives under `game/`. To use a different port, pass `--port`, for example `node serve.ts --port 9000`.
 
 Controls: WASD move / drive, mouse drag to orbit the camera, E enter or exit a car, click to shoot, F punch, Space brake, R reload, P pause.
 
